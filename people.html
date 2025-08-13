@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>uccMeet - People</title>
+    <!-- Linking to the external stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Adding a link for the 'Inter' font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Header Bar -->
+    <header id="main-header">
+        <div class="logo">uccMeet</div>
+        <div class="side-logo-buttons">
+            <button aria-label="Add" class="icon-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+            </button>
+            <button aria-label="Search" class="icon-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" >
+                    <circle cx="10" cy="11" r="7"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </button>
+            <button aria-label="Messenger" class="icon-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-3.197 6.518c-.4.309-.855.555-1.352.729a5.992 5.992 0 0 1-3.451.393c-1.292-.194-2.45-.956-3.007-2.144a8.355 8.355 0 0 1-.657-3.672c0-1.61.553-3.091 1.479-4.245A6.5 6.5 0 0 1 21 11.5z"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Second (Bottom) Navigation Bar -->
+    <div class="second-navbar" id="second-navbar">
+        <a href="index.html" class="nav-btn" aria-label="Home">
+            <div class="icon-container">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 11.5L12 5l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V11.5z"/>
+                </svg>
+            </div>
+        </a>
+        <a href="reels.html" class="nav-btn" aria-label="Videos">
+            <div class="icon-container">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="20" height="18" rx="2" ry="2"></rect>
+                    <line x1="8" y1="2" x2="8" y2="22"></line>
+                    <line x1="16" y1="2" x2="16" y2="22"></line>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                </svg>
+                <span class="badge">14</span>
+            </div>
+        </a>
+        <a href="people.html" class="nav-btn active" aria-label="People">
+            <div class="icon-container">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-3-3.87M7 21v-2a4 4 0 0 1 3-3.87M12 7a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/>
+                </svg>
+            </div>
+        </a>
+        <a href="marketplace.html" class="nav-btn" aria-label="Marketplace">
+            <div class="icon-container">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 6h16M4 12h16M4 18h16m-4-6v6m0-12v.01M8 12v6m0-12v.01m8 6h.01M8 18h.01"/>
+                </svg>
+            </div>
+        </a>
+        <a href="notifications.html" class="nav-btn" aria-label="Notifications">
+            <div class="icon-container">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M15 17h5l-1.405-1.405A2.032 2.032 0 0 1 18.5 14.5V11a6.5 6.5 0 1 0-13 0v3.5c0 .538-.214 1.055-.595 1.445L3 17h5m4 0v1a3 3 0 1 0 6 0v-1h-6z"/>
+                </svg>
+                <span class="badge">2</span>
+            </div>
+        </a>
+        <!-- Hamburger Menu icon -->
+        <button class="nav-btn" aria-label="Menu">
+            <div class="icon-container">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </div>
+        </button>
+    </div>
+
+    <main>
+        <div class="people-page-container">
+            <!-- Friend Requests section -->
+            <div class="requests-section">
+                <h3>Friend Requests</h3>
+                <div class="friend-request-card">
+                    <img src="https://placehold.co/80x80/007AFF/ffffff?text=U" alt="User Profile" class="friend-request-image">
+                    <div class="request-details">
+                        <span class="request-name">Kofi Mensah</span>
+                        <span class="mutual-friends">2 mutual friends</span>
+                        <div class="request-actions">
+                            <button class="confirm-btn">Confirm</button>
+                            <button class="delete-btn">Delete</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="friend-request-card">
+                    <img src="https://placehold.co/80x80/5856D6/ffffff?text=E" alt="User Profile" class="friend-request-image">
+                    <div class="request-details">
+                        <span class="request-name">Esi Amoah</span>
+                        <span class="mutual-friends">5 mutual friends</span>
+                        <div class="request-actions">
+                            <button class="confirm-btn">Confirm</button>
+                            <button class="delete-btn">Delete</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- People You May Know section -->
+            <div class="people-you-may-know-wrapper">
+                <div class="people-header">
+                    <h3>People You May Know</h3>
+                </div>
+                <div class="people-container">
+                    <div class="people-card">
+                        <img src="https://placehold.co/150x150/ccc/fff?text=P" alt="Profile" class="people-profile-image">
+                        <div class="people-info">
+                            <span class="people-name">Arkhosuarh Minty</span>
+                            <div class="people-buttons">
+                                <button class="add-friend-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20v-8m-4-4l4-4m4 4l-4-4M5 8v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z"/>
+                                    </svg>
+                                    Add friend
+                                </button>
+                                <button class="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="people-card">
+                        <img src="https://placehold.co/150x150/ccc/fff?text=E" alt="Profile" class="people-profile-image">
+                        <div class="people-info">
+                            <span class="people-name">Eunice Nje...</span>
+                            <div class="people-buttons">
+                                <button class="add-friend-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20v-8m-4-4l4-4m4 4l-4-4M5 8v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z"/>
+                                    </svg>
+                                    Add friend
+                                </button>
+                                <button class="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Linking to the external script file -->
+    <script src="script.js"></script>
+</body>
+</html>
